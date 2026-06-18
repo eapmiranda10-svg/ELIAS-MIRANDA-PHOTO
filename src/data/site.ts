@@ -10,8 +10,8 @@ export const site = {
   /** Short tagline shown under the brand on the Print Shop page. */
   tagline: "Limited surf & landscape prints",
 
-  /** Where the "Contact to buy" + contact form point people. */
-  email: "hello@example.com",
+  /** Where the "Contact to buy" + contact links point people. */
+  email: "eapmiranda10@gmail.com",
 
   /** Social links. Leave a value as "" to hide that link. */
   instagram: "https://instagram.com/yourhandle",
